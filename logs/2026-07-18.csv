@@ -1,0 +1,765 @@
+timestamp,event_type,status,process_name,window_title,duration_seconds,details
+2026-07-18T05:39:47.272Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.003,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T05:39:47.272Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,10.012,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T05:39:57.286Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:39:57.286Z,desktop_session,closed,chrome.exe,Running Script Instructions - Google Chrome,2.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:39:59.294Z,desktop_session,checkpoint,chrome.exe,New Tab - Google Chrome,1.0,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:39:59.294Z,desktop_session,closed,chrome.exe,New Tab - Google Chrome,2.003,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:01.299Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:01.299Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,4.005,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:05.304Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.002,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T05:40:06.311Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,1.0,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:06.311Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,3.002,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:09.316Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.001,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-07-18T05:40:09.316Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),8.009,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-07-18T05:40:17.327Z,desktop_session,checkpoint,explorer.exe,Task Switching,1.002,C:\Windows\explorer.exe
+2026-07-18T05:40:17.327Z,desktop_session,closed,explorer.exe,Task Switching,2.006,C:\Windows\explorer.exe
+2026-07-18T05:40:19.337Z,desktop_session,closed,explorer.exe,,1.001,C:\Windows\explorer.exe
+2026-07-18T05:40:20.341Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:21.345Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:21.345Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,11.011,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:21.345Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,21.019,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:21.345Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,31.027,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:21.345Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,41.036,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:21.345Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,51.042,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:21.345Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,61.051,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:21.345Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,71.061,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:40:21.345Z,desktop_session,closed,chrome.exe,frontend - Google Chrome,81.07,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:41:42.417Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,1.002,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:41:42.417Z,desktop_session,closed,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,2.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:41:44.422Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,1.003,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:41:44.422Z,desktop_session,closed,chrome.exe,frontend - Google Chrome,4.005,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:41:48.433Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.001,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T05:41:48.433Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,4.003,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T05:41:52.439Z,desktop_session,closed,explorer.exe,,1.001,C:\Windows\explorer.exe
+2026-07-18T05:41:53.442Z,desktop_session,closed,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,1.0,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:41:54.447Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:41:54.447Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,11.009,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:41:54.447Z,desktop_session,closed,chrome.exe,frontend - Google Chrome,15.013,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:42:09.461Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,1.002,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:42:09.461Z,desktop_session,closed,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,2.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:42:11.465Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:42:11.465Z,desktop_session,closed,chrome.exe,frontend - Google Chrome,2.006,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T05:42:13.471Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.003,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T06:13:20.752Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.006,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T06:13:20.752Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,10.016,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T06:13:30.772Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:31.776Z,desktop_session,checkpoint,chrome.exe,New Tab - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:31.776Z,desktop_session,closed,chrome.exe,New Tab - Google Chrome,2.003,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:33.779Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:33.779Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,4.007,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:37.786Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.003,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T06:13:37.786Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,11.01,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T06:13:48.798Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,1.002,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:49.803Z,desktop_session,checkpoint,chrome.exe,New Tab - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:49.803Z,desktop_session,closed,chrome.exe,New Tab - Google Chrome,3.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:52.807Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:52.807Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,11.014,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:52.807Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,21.022,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:52.807Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,31.03,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:52.807Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,41.039,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:13:52.807Z,desktop_session,closed,chrome.exe,frontend - Google Chrome,49.046,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,11.013,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,21.022,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,31.03,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,41.039,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,51.047,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,61.059,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,71.066,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,81.075,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,91.084,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,101.092,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,111.1,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,121.107,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:14:41.854Z,desktop_session,closed,chrome.exe,Running Script Instructions - Google Chrome,123.11,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:16:44.968Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,1.0,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:16:44.968Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,11.009,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:16:44.968Z,desktop_session,checkpoint,chrome.exe,frontend - Google Chrome,21.018,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:16:44.968Z,desktop_session,closed,chrome.exe,frontend - Google Chrome,27.023,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,1.008,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,11.019,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,21.026,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,31.034,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,41.043,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,51.051,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,61.058,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,71.067,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,81.076,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,91.087,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,101.095,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,111.103,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,121.11,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,131.145,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,141.15,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,151.157,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,161.165,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,171.173,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,181.181,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,191.19,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,201.197,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,211.205,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,221.215,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,231.223,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,241.232,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,251.24,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,261.248,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,271.256,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,281.265,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,291.274,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,301.285,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,311.293,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,321.301,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,331.308,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,341.318,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,351.327,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,361.346,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,371.356,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,381.365,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,391.373,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:23:45.832Z,presence_event,idle,,,303.703,User went idle
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:17:11.992Z,desktop_session,closed,chrome.exe,Running Script Instructions - Google Chrome,393.84,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:15.863Z,presence_event,active,,,513.734,User active
+2026-07-18T06:27:15.559Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 February_Listening Practice Test 1 | IELTS Online Tests - Google Chrome,0.696,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:15.559Z,desktop_session,closed,chrome.exe,IELTS Mock Test 2025 February_Listening Practice Test 1 | IELTS Online Tests - Google Chrome,9.703,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,11.009,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,21.017,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,31.025,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,41.033,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,51.044,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,61.052,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,71.062,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,81.07,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,91.079,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,101.088,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,111.096,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,121.105,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,131.112,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,141.121,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,151.128,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,161.138,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,171.147,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,181.156,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,191.164,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,201.172,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,211.181,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,221.189,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,231.197,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,241.207,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,251.216,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,261.225,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,271.233,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,281.241,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,291.249,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,301.258,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,311.265,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,321.275,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:32:55.906Z,presence_event,idle,,,300.953,User went idle
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:27:25.568Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:00.944Z,presence_event,active,,,545.991,User active
+2026-07-18T06:27:25.568Z,desktop_session,closed,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,330.464,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:01.070Z,desktop_session,checkpoint,WhatsApp.Root.exe,WhatsApp,1.004,C:\Program Files\WindowsApps\5319275A.WhatsAppDesktop_2.2625.101.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe
+2026-07-18T06:37:01.070Z,desktop_session,checkpoint,WhatsApp.Root.exe,WhatsApp,11.015,C:\Program Files\WindowsApps\5319275A.WhatsAppDesktop_2.2625.101.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe
+2026-07-18T06:37:01.070Z,desktop_session,closed,WhatsApp.Root.exe,WhatsApp,13.018,C:\Program Files\WindowsApps\5319275A.WhatsAppDesktop_2.2625.101.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe
+2026-07-18T06:37:14.090Z,desktop_session,closed,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,1.0,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:15.091Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.004,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T06:37:15.091Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,3.012,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T06:37:18.103Z,desktop_session,closed,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:19.111Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:19.111Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,11.01,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:19.111Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,13.012,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:32.127Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:32.127Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,2.002,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:34.129Z,desktop_session,checkpoint,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,1.006,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:34.129Z,desktop_session,closed,chrome.exe,IELTS Exam Library | IELTS Online Tests - Google Chrome,7.012,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,11.01,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,21.018,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,31.026,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,41.035,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,51.044,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,61.053,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,71.062,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,81.07,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,91.079,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,101.088,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,111.098,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,121.106,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,131.114,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,141.122,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,151.129,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,161.138,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,171.148,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,181.155,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,191.164,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,201.172,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,211.181,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,221.188,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,231.197,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,241.204,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,251.212,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,261.22,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,271.228,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,281.236,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,291.244,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,301.254,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,311.263,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,321.274,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,331.284,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,341.293,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,351.302,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,361.311,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,371.322,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,381.33,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,391.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,401.349,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,411.358,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,421.368,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,431.377,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,441.387,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,451.398,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,461.407,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,471.416,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:37:41.144Z,desktop_session,closed,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,472.417,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:33.567Z,desktop_session,closed,explorer.exe,,1.0,C:\Windows\explorer.exe
+2026-07-18T06:45:34.570Z,desktop_session,closed,explorer.exe,Task View,1.003,C:\Windows\explorer.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,11.012,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,21.022,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,31.031,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,41.041,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,51.051,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,61.06,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,71.07,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,81.079,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,91.089,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,101.098,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,111.107,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,121.116,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,131.124,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,141.133,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,151.141,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,161.15,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,171.159,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,181.169,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,191.18,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,201.189,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,211.197,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,221.207,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,231.218,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,241.226,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,251.234,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,261.243,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,271.253,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,281.263,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,291.272,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,301.284,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,311.293,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,321.303,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,331.313,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,341.322,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,351.332,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,361.341,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,371.35,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,381.358,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,391.368,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,401.378,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,411.388,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,421.398,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,431.407,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,441.417,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,451.425,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,461.432,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,471.442,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,481.452,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,491.462,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,501.471,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,511.48,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,521.489,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,531.499,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,541.509,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,551.519,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,561.529,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,571.539,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,581.549,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,591.559,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,601.569,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,611.578,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,621.587,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,631.596,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,641.605,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,651.614,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,661.622,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,671.63,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,681.639,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,691.648,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,701.658,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,711.666,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,721.677,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,731.686,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,741.695,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,751.704,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,761.713,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,771.721,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,781.73,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,791.74,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,801.751,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,811.761,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,821.771,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,831.781,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,841.79,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,851.798,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,861.808,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,871.817,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,881.826,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,891.836,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,901.845,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,911.854,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,921.863,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,931.874,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,941.882,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,951.89,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,961.9,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,971.91,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,981.919,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,991.928,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1001.936,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1011.945,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1021.953,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1031.963,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1041.974,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1051.985,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1061.994,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1072.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1082.012,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1092.021,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1102.03,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1112.039,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1122.054,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1132.066,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1142.077,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1152.086,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1162.094,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1172.105,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1182.115,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1192.125,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1202.134,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1212.145,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1222.154,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1232.166,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1242.175,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1252.184,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1262.194,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1272.202,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1282.21,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1292.22,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1302.229,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1312.239,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1322.249,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1332.257,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1342.267,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1352.276,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1362.285,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1372.294,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1382.303,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1392.313,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1402.322,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1412.33,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1422.338,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1432.347,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1442.359,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1452.368,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1462.377,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1472.386,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1482.396,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1492.406,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1502.414,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1512.424,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1522.433,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1532.442,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1542.452,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1552.463,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1562.471,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1572.481,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1582.489,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1592.499,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1602.508,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1612.519,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1622.528,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1632.537,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1642.548,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1652.559,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1662.569,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1672.577,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1682.587,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1692.596,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1702.605,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1712.615,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1722.624,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1732.633,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1742.641,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1752.65,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1762.658,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1772.667,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1782.678,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1792.689,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1802.698,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1812.708,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1822.716,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1832.725,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1842.736,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1852.743,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1862.752,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1872.761,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1882.77,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T06:45:35.575Z,desktop_session,closed,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1889.777,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:05.354Z,desktop_session,checkpoint,ShellHost.exe,Quick settings,1.003,C:\Windows\System32\ShellHost.exe
+2026-07-18T07:17:05.354Z,desktop_session,closed,ShellHost.exe,Quick settings,2.004,C:\Windows\System32\ShellHost.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,11.01,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,21.02,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,31.029,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,41.036,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,51.043,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,61.05,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,71.057,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,81.064,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,91.072,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,101.079,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,111.087,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,121.093,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,131.101,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,141.109,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,151.117,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,161.124,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,171.132,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,181.14,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,191.146,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,201.153,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,211.16,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,221.168,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,231.176,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,241.184,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,251.191,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,261.199,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,271.207,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,281.215,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,291.223,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,301.23,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,311.238,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,321.247,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,331.255,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,341.263,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,351.271,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,361.278,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,371.286,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,381.294,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,391.301,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,401.308,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,411.314,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,421.322,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,431.328,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,441.336,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,451.344,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,461.351,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,471.357,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,481.365,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,491.373,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,501.38,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,511.388,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,521.397,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,531.404,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,541.41,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,551.418,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,561.426,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,571.433,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,581.44,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,591.446,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,601.452,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,611.459,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,621.466,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,631.474,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,641.482,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,651.491,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,661.501,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,671.508,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,681.516,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,691.523,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,701.529,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,711.536,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,721.544,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,731.551,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,741.558,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,751.565,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,761.573,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,771.581,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,781.589,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,791.597,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:17:07.362Z,desktop_session,closed,chrome.exe,IELTS Mock Test 2025 January Reading Practice Test 1 - Google Chrome,795.601,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,11.011,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,21.018,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,31.024,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,41.032,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,51.039,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,61.045,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,71.054,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,81.06,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,91.067,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,101.075,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,111.083,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,121.091,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,131.098,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,141.105,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,151.112,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,161.12,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,171.128,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,181.137,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,191.143,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,201.15,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,211.157,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,221.164,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,231.172,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,241.179,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,251.187,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,261.196,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,271.203,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,281.213,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,291.22,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,301.228,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,311.236,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,321.244,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,331.253,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,341.26,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,351.268,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,361.275,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,371.283,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,381.291,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,391.299,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,401.308,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,411.316,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,421.325,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,431.332,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,441.34,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,451.346,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,461.355,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,471.361,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,481.367,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,491.373,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,501.379,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,511.385,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,521.393,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:39:06.439Z,presence_event,idle,,,303.453,User went idle
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T07:30:22.963Z,desktop_session,closed,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,523.476,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T08:26:22.609Z,system_event,workstation_locked,,,0.0,
+2026-07-18T12:24:43.563Z,desktop_session,checkpoint,LockApp.exe,Windows Default Lock Screen,0.0,C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe
+2026-07-18T12:24:46.782Z,system_event,workstation_unlocked,,,0.0,
+2026-07-18T12:24:43.563Z,desktop_session,closed,LockApp.exe,Windows Default Lock Screen,0.0,C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe
+2026-07-18T12:24:47.591Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,0.0,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:49.599Z,presence_event,active,,,17446.613,User active
+2026-07-18T12:24:47.591Z,desktop_session,closed,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,6.003,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:55.604Z,desktop_session,closed,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:56.607Z,desktop_session,checkpoint,explorer.exe,Task View,1.001,C:\Windows\explorer.exe
+2026-07-18T12:24:56.607Z,desktop_session,closed,explorer.exe,Task View,3.003,C:\Windows\explorer.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,11.008,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,21.015,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,31.022,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,41.029,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,51.037,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,61.046,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,71.052,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,81.062,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,91.07,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,101.079,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,111.087,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,121.099,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,131.107,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,141.114,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,151.124,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,161.133,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,171.144,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,181.153,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,191.162,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,201.172,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,211.181,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,221.212,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,231.222,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,241.229,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,251.238,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,261.246,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,271.255,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,281.264,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,291.273,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,301.281,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,311.291,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,321.299,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:30:29.650Z,presence_event,idle,,,300.266,User went idle
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,330.038,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,330.038,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,330.038,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,330.038,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:31:09.661Z,presence_event,active,,,340.277,User active
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,331.333,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,341.342,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,351.35,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,361.359,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,371.368,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,381.377,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,391.386,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,401.393,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,411.402,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,421.411,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,431.421,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,441.429,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,checkpoint,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,451.436,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:24:59.612Z,desktop_session,closed,chrome.exe,PTOS backend architecture implementation - Claude - Google Chrome,457.441,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:33:17.064Z,desktop_session,checkpoint,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:33:17.064Z,desktop_session,closed,chrome.exe,IELTS Mock Test 2025 January_Reading Practice Test 1 | IELTS Online Tests - Google Chrome,2.007,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:33:19.071Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,1.003,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:33:19.071Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,11.011,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:33:19.071Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,12.013,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:33:31.084Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.002,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:33:31.084Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,11.01,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:33:42.097Z,desktop_session,closed,ShellExperienceHost.exe,New notification,1.001,C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe
+2026-07-18T12:33:43.098Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.003,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:33:43.098Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,11.009,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:33:43.098Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,21.017,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:33:43.098Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,26.021,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:34:09.119Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:09.119Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,3.006,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,1.002,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,11.01,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,21.019,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,31.028,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,41.039,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,51.048,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,61.056,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,71.065,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,81.099,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,91.116,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,101.124,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,111.131,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,121.139,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,131.147,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,141.157,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,151.166,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,161.173,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,171.181,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,181.189,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:34:12.126Z,desktop_session,closed,chrome.exe,Running Script Instructions - Google Chrome,186.194,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:37:18.321Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.003,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:37:18.321Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,11.01,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:37:18.321Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,21.019,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:37:18.321Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,31.027,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:37:18.321Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,33.03,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:37:51.353Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,1.0,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:37:51.353Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,11.035,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:37:51.353Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,21.043,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:37:51.353Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,31.052,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:37:51.353Z,desktop_session,closed,chrome.exe,Running Script Instructions - Google Chrome,41.06,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:38:32.413Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.002,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:38:32.413Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,11.009,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:38:32.413Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,21.016,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:38:32.413Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,31.024,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:38:32.413Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,41.031,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:38:32.413Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,49.039,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:39:21.454Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:39:21.454Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,11.013,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:39:21.454Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,21.026,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:39:21.454Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,31.035,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:39:21.454Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,41.043,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:39:21.454Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,51.052,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:39:21.454Z,desktop_session,closed,chrome.exe,Running Script Instructions - Google Chrome,56.056,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:17.510Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.003,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:40:17.510Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,11.011,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:40:17.510Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,21.019,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:40:17.510Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,28.025,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,1.005,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,11.013,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,21.022,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,31.03,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,41.038,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,51.047,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,61.054,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,71.091,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,81.1,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,91.108,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,101.117,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,111.125,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,checkpoint,chrome.exe,Running Script Instructions - Google Chrome,121.137,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:40:45.535Z,desktop_session,closed,chrome.exe,Running Script Instructions - Google Chrome,123.14,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-07-18T12:42:48.675Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.003,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe

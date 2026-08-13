@@ -1,0 +1,77 @@
+{
+  "date": "2026-08-11",
+  "activities": {
+    "Code.exe::dashboard.py - ptos_deployment - Visual Studio Code": {
+      "total_seconds": 514,
+      "unsent_seconds": 237
+    },
+    "chrome.exe::PTOS - Productive Time on System - Swagger UI - Google Chrome": {
+      "total_seconds": 730,
+      "unsent_seconds": 428
+    },
+    "chrome.exe::New Tab - Google Chrome": {
+      "total_seconds": 2,
+      "unsent_seconds": 0
+    },
+    "chrome.exe::PTOS Live Monitor - Google Chrome": {
+      "total_seconds": 31,
+      "unsent_seconds": 9
+    },
+    "explorer.exe::Task Switching": {
+      "total_seconds": 5,
+      "unsent_seconds": 0
+    },
+    "WINWORD.EXE::Command Flow - Word (Product Activation Failed)": {
+      "total_seconds": 248,
+      "unsent_seconds": 131
+    },
+    "explorer.exe::": {
+      "total_seconds": 24,
+      "unsent_seconds": 0
+    },
+    "WhatsApp.Root.exe::WhatsApp": {
+      "total_seconds": 2,
+      "unsent_seconds": 0
+    },
+    "ms-teams.exe::Microsoft Teams": {
+      "total_seconds": 9,
+      "unsent_seconds": 0
+    },
+    "ms-teams.exe::Teams and Channels | Microsoft Teams": {
+      "total_seconds": 1,
+      "unsent_seconds": 0
+    },
+    "ms-teams.exe::Teams and Channels | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams": {
+      "total_seconds": 2,
+      "unsent_seconds": 0
+    },
+    "ms-teams.exe::Teams and Channels | CF Practical D Div BTI Sem XI 2026 | General | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams": {
+      "total_seconds": 4,
+      "unsent_seconds": 0
+    },
+    "ms-teams.exe::Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams": {
+      "total_seconds": 57,
+      "unsent_seconds": 0
+    },
+    "ms-teams.exe::Chat | MANAV BHUTA - 70322100097 | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams": {
+      "total_seconds": 11,
+      "unsent_seconds": 0
+    },
+    "WINWORD.EXE::": {
+      "total_seconds": 1,
+      "unsent_seconds": 0
+    },
+    "LockApp.exe::Windows Default Lock Screen": {
+      "total_seconds": 3,
+      "unsent_seconds": 3
+    }
+  },
+  "idle_events": [
+    {
+      "device_id": "DESKTOP-MFF68CH",
+      "start_time": "2026-08-11T08:13:17.970Z",
+      "duration_seconds": 0,
+      "reason": "workstation_locked"
+    }
+  ]
+}

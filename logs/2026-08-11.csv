@@ -1,0 +1,235 @@
+timestamp,event_type,status,process_name,window_title,duration_seconds,details
+2026-08-11T07:45:56.849Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.001,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:45:56.849Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,8.009,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:46:04.860Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:46:05.866Z,desktop_session,checkpoint,chrome.exe,New Tab - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:46:05.866Z,desktop_session,closed,chrome.exe,New Tab - Google Chrome,2.007,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:46:07.876Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:46:07.876Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,2.003,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:46:09.883Z,desktop_session,closed,explorer.exe,Task Switching,1.0,C:\Windows\explorer.exe
+2026-08-11T07:46:10.883Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.003,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:46:10.883Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,8.019,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:46:18.906Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.001,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:46:18.906Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),11.01,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:46:18.906Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),18.018,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:46:36.924Z,desktop_session,closed,explorer.exe,,1.003,C:\Windows\explorer.exe
+2026-08-11T07:46:37.929Z,desktop_session,checkpoint,WhatsApp.Root.exe,WhatsApp,1.002,C:\Program Files\WindowsApps\5319275A.WhatsAppDesktop_2.2630.101.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe
+2026-08-11T07:46:37.929Z,desktop_session,closed,WhatsApp.Root.exe,WhatsApp,2.004,C:\Program Files\WindowsApps\5319275A.WhatsAppDesktop_2.2630.101.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe
+2026-08-11T07:46:39.936Z,desktop_session,checkpoint,explorer.exe,,1.0,C:\Windows\explorer.exe
+2026-08-11T07:46:39.936Z,desktop_session,checkpoint,explorer.exe,,11.007,C:\Windows\explorer.exe
+2026-08-11T07:46:39.936Z,desktop_session,closed,explorer.exe,,20.019,C:\Windows\explorer.exe
+2026-08-11T07:46:59.959Z,desktop_session,checkpoint,ms-teams.exe,Microsoft Teams,1.064,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:46:59.959Z,desktop_session,closed,ms-teams.exe,Microsoft Teams,9.106,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:09.073Z,desktop_session,closed,ms-teams.exe,Teams and Channels | Microsoft Teams,1.01,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:10.088Z,desktop_session,checkpoint,ms-teams.exe,Teams and Channels | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,1.001,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:10.088Z,desktop_session,closed,ms-teams.exe,Teams and Channels | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,2.003,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:12.095Z,desktop_session,checkpoint,ms-teams.exe,Teams and Channels | CF Practical D Div BTI Sem XI 2026 | General | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,1.001,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:12.095Z,desktop_session,closed,ms-teams.exe,Teams and Channels | CF Practical D Div BTI Sem XI 2026 | General | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,4.007,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:16.106Z,desktop_session,checkpoint,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,1.002,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:16.106Z,desktop_session,checkpoint,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,11.019,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:16.106Z,desktop_session,checkpoint,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,21.039,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:16.106Z,desktop_session,checkpoint,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,31.051,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:16.106Z,desktop_session,closed,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,33.054,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:49.164Z,desktop_session,checkpoint,explorer.exe,,1.002,C:\Windows\explorer.exe
+2026-08-11T07:47:49.164Z,desktop_session,closed,explorer.exe,,2.003,C:\Windows\explorer.exe
+2026-08-11T07:47:51.170Z,desktop_session,checkpoint,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,1.0,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:47:51.170Z,desktop_session,closed,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,10.03,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:48:01.203Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.003,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:48:01.203Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,11.031,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:48:01.203Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,21.055,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:48:01.203Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,31.069,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:48:01.203Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,41.08,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:48:01.203Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,51.09,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:48:01.203Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,57.096,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:48:58.304Z,desktop_session,checkpoint,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,1.0,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:48:58.304Z,desktop_session,closed,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,8.007,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:49:06.315Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.0,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:49:06.315Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),6.006,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:49:12.321Z,desktop_session,checkpoint,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,1.004,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:49:12.321Z,desktop_session,closed,ms-teams.exe,Chat | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,6.01,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:49:18.333Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.001,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:49:18.333Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,5.004,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:49:23.337Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.009,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:49:23.337Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,6.014,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:49:29.353Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.002,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:49:29.353Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),11.011,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:49:29.353Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),21.024,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:49:50.377Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.002,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:49:50.377Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,11.031,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:49:50.377Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,20.058,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:50:10.440Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.005,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:50:10.440Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),4.016,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:50:14.459Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.001,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:50:14.459Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,3.006,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:50:17.483Z,desktop_session,closed,explorer.exe,Task Switching,1.001,C:\Windows\explorer.exe
+2026-08-11T07:50:18.487Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.0,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:50:18.487Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),7.008,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:50:25.495Z,desktop_session,checkpoint,explorer.exe,Task Switching,1.004,C:\Windows\explorer.exe
+2026-08-11T07:50:25.495Z,desktop_session,closed,explorer.exe,Task Switching,3.008,C:\Windows\explorer.exe
+2026-08-11T07:50:28.509Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.006,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:28.509Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,7.013,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:35.522Z,desktop_session,checkpoint,ms-teams.exe,Chat | MANAV BHUTA - 70322100097 | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,1.004,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:50:35.522Z,desktop_session,closed,ms-teams.exe,Chat | MANAV BHUTA - 70322100097 | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,5.009,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:50:40.533Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:40.533Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,4.005,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:44.541Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.0,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:50:44.541Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),7.006,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:50:51.550Z,desktop_session,closed,WINWORD.EXE,,1.001,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:50:52.557Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.0,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:50:52.557Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),4.005,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,11.011,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,21.02,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,31.031,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,41.039,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,51.048,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,61.063,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,71.073,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,81.082,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,91.092,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,101.102,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,111.11,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:50:56.566Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,118.116,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:52:54.683Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.003,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:52:54.683Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),11.012,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:52:54.683Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),21.025,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:52:54.683Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),31.033,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:53:25.722Z,desktop_session,closed,explorer.exe,,1.006,C:\Windows\explorer.exe
+2026-08-11T07:53:26.731Z,desktop_session,checkpoint,ms-teams.exe,Chat | MANAV BHUTA - 70322100097 | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,1.002,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:53:26.731Z,desktop_session,closed,ms-teams.exe,Chat | MANAV BHUTA - 70322100097 | Shri Vile Parle Kelavani Mandal | DVVIT.PATEL09@nmims.in | Microsoft Teams,6.006,C:\Program Files\WindowsApps\MSTeams_26198.304.4946.9672_x64__8wekyb3d8bbwe\ms-teams.exe
+2026-08-11T07:53:32.741Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.001,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:53:32.741Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),11.011,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:53:32.741Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),19.018,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.001,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,11.01,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,21.019,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,31.028,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,41.036,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,51.045,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,61.055,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,71.064,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,81.074,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,91.082,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,101.091,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:53:51.763Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,107.097,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.0,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,11.008,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,21.016,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,31.024,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,41.032,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,51.04,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,61.049,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,71.057,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,81.066,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,91.073,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,101.082,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,111.092,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,121.1,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,131.107,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,141.115,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,151.124,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,161.131,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,171.14,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,181.148,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,191.156,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,201.164,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,211.176,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,221.183,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,231.191,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:55:38.862Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,233.2,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:32.063Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.004,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:59:32.063Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,2.005,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:59:34.072Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,1.0,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:59:34.072Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,11.008,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:59:34.072Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,20.017,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.0,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,11.008,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,21.017,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,31.026,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,41.033,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,51.041,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,61.048,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,71.058,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,81.066,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,91.075,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,101.083,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,111.092,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,121.099,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,131.107,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,141.118,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,151.127,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,161.138,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,171.147,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,181.156,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,191.167,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,201.174,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,211.18,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,221.188,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,231.197,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T07:59:54.092Z,desktop_session,closed,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,237.202,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
+2026-08-11T08:03:51.294Z,desktop_session,checkpoint,chrome.exe,PTOS Live Monitor - Google Chrome,1.005,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:03:51.294Z,desktop_session,closed,chrome.exe,PTOS Live Monitor - Google Chrome,9.012,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,1.002,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,11.01,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,21.02,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,31.028,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,41.037,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,51.046,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,61.055,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,71.064,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,81.075,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,91.085,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,101.097,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,111.106,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,121.117,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,131.125,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,141.135,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,151.144,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,161.153,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,171.162,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,181.171,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,191.179,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,201.188,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,211.195,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,221.205,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,231.214,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,241.224,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,251.238,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,261.248,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,271.257,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,281.266,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,291.275,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,301.284,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,311.294,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,321.306,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,331.314,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,341.324,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,351.333,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,361.341,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,371.351,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,381.36,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,391.37,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,401.381,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,411.389,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,checkpoint,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,421.398,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:04:00.310Z,desktop_session,closed,chrome.exe,PTOS - Productive Time on System - Swagger UI - Google Chrome,428.405,C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.006,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),11.015,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),21.023,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),31.031,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),41.041,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),51.05,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),61.063,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),71.072,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),81.08,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),91.091,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),101.102,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),128.892,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:11:08.715Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),129.251,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:13:17.970Z,system_event,workstation_locked,,,0.0,
+2026-08-11T08:13:18.617Z,desktop_session,checkpoint,LockApp.exe,Windows Default Lock Screen,1.004,C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe
+2026-08-11T08:13:22.003Z,system_event,workstation_unlocked,,,0.0,
+2026-08-11T08:13:18.617Z,desktop_session,closed,LockApp.exe,Windows Default Lock Screen,3.386,C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe
+2026-08-11T08:13:22.638Z,desktop_session,checkpoint,WINWORD.EXE,Command Flow - Word (Product Activation Failed),1.0,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:13:22.638Z,desktop_session,closed,WINWORD.EXE,Command Flow - Word (Product Activation Failed),2.003,C:\Program Files (x86)\Microsoft Office\Office15\WINWORD.EXE
+2026-08-11T08:13:24.642Z,desktop_session,checkpoint,Code.exe,dashboard.py - ptos_deployment - Visual Studio Code,1.004,C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe
